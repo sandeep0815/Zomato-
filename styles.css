@@ -1,0 +1,194 @@
+*{
+          margin: 0;
+}
+body{
+          background-color: rgb(255, 243, 243);
+}
+.image{
+          position: relative;
+}
+
+.card:hover{
+          transform: scale(1.0300);
+          background-color: white;
+          border-color: white;
+          border-radius: 20px;
+          
+}
+.off{
+          color: white;
+          background-color: rgba(27, 102, 213, 0.579);
+          font-size: 20px;
+          position: absolute;
+          bottom: 20px;
+          left: 0px;
+          border-radius: 8px;
+          padding: 3px;
+}
+.card{
+          display: inline-block;
+          margin-left: 10px;
+          margin-top: 10px;
+          cursor: pointer;
+          border: 10px solid rgb(255, 243, 243);
+}
+
+.box{
+          display: inline-block;
+}
+.img{
+          height: 250px;
+          width: auto;
+          border-radius: 20px;
+}
+.restaurant_name{
+          font-size: 20px;
+          font-weight: bold;
+}
+.restaurant,.food,.Location{
+          position: relative;
+          margin-top: 10px;
+          margin-bottom: 10px;
+}
+.rating{
+          background-color: green;
+          color: white;
+          height: 20px;
+          padding: 3px;
+          position: absolute;
+          right: 5px;
+          width: auto;
+          border-radius: 8px;
+
+}
+
+.price{
+          position: absolute;
+          right: 5px;
+           font-size: 15px;
+          color: rgb(162, 158, 158);
+}
+.distance{
+          position: absolute;
+          right: 5px;
+}
+.food_name,.place{
+          font-size: 15px;
+          color: rgb(162, 158, 158);
+}
+.distance{
+font-weight: bold;
+font-size: 13px;
+}
+.first,.second{
+          margin-left: 200px;
+}
+.hname{
+          color: rgb(213, 57, 57);
+          margin-right: 50px;
+          font-weight: bold;
+          font-size: 30px;
+}
+.searching{
+          width: 300px;
+          height: 40px;
+        
+          margin-right: 50px;
+          position: relative;
+          bottom: 16px;
+          
+}
+button{
+    height: 50px;
+    width: 80px;
+    position: relative;
+    bottom: 10px;
+    font-size: 20px;
+    margin-left: 50px;
+    border: none;
+    background-color: white;
+    color: rgb(94, 91, 91);
+    
+}
+.head{
+          background-color: white;
+}
+.imag{
+          
+          height: 30px;
+          width: 30px;
+          margin: 10px;
+          
+}
+.paraname{
+          position: relative;
+          bottom: 18px;
+          font-size: 20px;
+          font-weight: lighter;
+          color: grey
+} 
+.holedining{
+          margin-left: 200px;
+         
+}
+.holedelivry,.holenight{
+          margin-left: 20px;
+}
+.first{
+          
+          margin-bottom: 20px;
+}
+.second{
+          padding-bottom: 20px;
+          position: sticky;
+          top: 0px;
+          background-color: white;
+}
+.third{
+          height: 450px;
+          
+          background-color: rgb(240, 237, 237);
+          margin-bottom: 80px;
+          position: relative;
+}
+.second{
+          margin-left: 0;
+}
+.collectionname{
+    font-size: 25px;
+    margin-left: 185px;
+    padding: 10px;
+    font-weight: medium;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+.coll1stimg{
+    height: 270px;
+    width: 200px;
+    position: relative;
+    left: 200px;
+    top: 40px;
+    border-radius: 8px;
+}
+.collpara{
+    color: white;
+    font-family:serif;
+    
+       position: relative;
+    
+       left: 210px;
+       bottom: 20px;
+       
+    
+}
+.secondcollection,.thirdrdcollection,.fourthcollection,.fifthcollection{
+                  margin-left: 40px;
+}
+.bottomheading{
+    margin-top: 20px;
+    font-size: 18px;
+    color: rgb(166, 163, 163);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: lighter;
+
+}
